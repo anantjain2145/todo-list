@@ -8,24 +8,33 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #f1f5f9;
+
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top: 100px;
+
+    padding: 80px 20px;
+}
+
+h1 {
+    color: #1e293b;
+    margin-bottom: 20px;
 }
 
 form {
     display: flex;
     gap: 10px;
-    margin-top: 20px;
+    margin-top: 10px;
 }
 
 input {
     padding: 12px;
     width: 250px;
+
     border: 1px solid #ccc;
     border-radius: 6px;
     outline: none;
+    font-size: 15px;
 }
 
 input:focus {
@@ -34,8 +43,10 @@ input:focus {
 
 button {
     padding: 12px 20px;
+
     background-color: #2563eb;
     color: white;
+
     border: none;
     border-radius: 6px;
     cursor: pointer;
@@ -55,12 +66,31 @@ li {
     background-color: white;
     padding: 14px;
     margin-bottom: 10px;
+
     border-radius: 6px;
     cursor: pointer;
+
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    overflow-wrap: anywhere;
 }
 
 li:hover {
     background-color: #fee2e2;
     text-decoration: line-through;
+}
+
+@media (max-width: 400px) {
+    form {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    ul {
+        width: 100%;
+    }
 }
