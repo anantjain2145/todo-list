@@ -1,0 +1,5 @@
+{
+  "name": "Todo List",
+  "description": "A simple static HTML and JavaScript todo list application.",
+  "requestFramePermissions": []
+}
